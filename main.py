@@ -29,6 +29,7 @@ def main() -> None:
     assert "1,204 excuses" in ENTRY and "Boss Memory" in ENTRY
     assert "97/100" in ENTRY and "Mercury" in ENTRY
     assert ENTRY.endswith("leave forgiven.")
+    assert '"Sorry, 14 late' in ENTRY and ENTRY.count("•") == 4
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY)
